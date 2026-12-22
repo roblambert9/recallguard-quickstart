@@ -1,0 +1,24 @@
+{
+  "api": "https://recallguard-api.vercel.app",
+  "status": "ok",
+  "dataset_count": 54722,
+  "dataset_built_at": "2026-12-17T18:29:49Z",
+  "date_min": "1991-07-17",
+  "date_max": "2026-12-17",
+  "source_count": 13,
+  "sources": {
+    "fda-device": 11687,
+    "health-canada-medical-devices": 8676,
+    "health-canada-tc": 7202,
+    "fda-food": 6406,
+    "health-canada-cfia": 5328,
+    "health-canada-consumer-product-safety": 5215,
+    "fda-drug": 3509,
+    "health-canada-drugs-and-health-products": 1938,
+    "health-canada-communications-and-public-affairs-branch": 1814,
+    "cpsc": 1625,
+    "health-canada-marketed-health-products": 1161,
+    "health-canada-controlled-substances-and-cannabis": 99,
+    "health-canada-hc": 62
+  }
+}
